@@ -1,0 +1,60 @@
+{
+  "layout": {
+    "companyLogoAlt": "Meetup Travel",
+    "header": {
+      "search": "Where do you want to go",
+      "home": "Home",
+      "plan": "Plan",
+      "about": "About Meetup"
+    },
+    "footer": {
+      "bestMonthTours": "OUR OFFICE",
+      "customer": "OUR OFFICE",
+      "enterprise": "ENTERPRISE COOPERATION",
+      "appDownload": "DOWNLOAD THE APPLICATION",
+      "certification": "CERTIFIED BY",
+      "connect": "CONNECT WITH US",
+      "address": "Address",
+      "hotline": "hotline",
+      "whatsapp": "Whatsapp",
+      "email": "Email",
+      "website": "Website",
+      "contact": "Contact"
+    }
+  },
+  "error": {
+    "500": {
+      "title": "Something went wrong",
+      "code": "Oops!",
+      "description": "Sorry, the page you are looking for is currently unavailable",
+      "button": {
+        "label": "Go Back to Home"
+      },
+      "meta": {
+        "title": "Oops! | Something went wrong",
+        "desc": "The page you are looking for is currently unavailable"
+      }
+    },
+    "404": {
+      "title": "Page not found",
+      "code": "404 Error",
+      "description": "Sorry, the page you are looking for doesn't exist",
+      "button": {
+        "label": "Take me home"
+      },
+      "meta": {
+        "title": "404 Error | Page not found",
+        "desc": "Sorry, the page you are looking for doesn't exist"
+      }
+    }
+  },
+  "button": {
+    "seeMore": "See more"
+  },
+  "meta": {
+    "title": "Meetup - Travel like  a local in Vietnam",
+    "description": "Download Meetup and Explore Vietnam Like a Local Meetup is your go-to app for booking top-quality tours in Vietnam. All our tours are highly rated on leading review platforms, ensuring you have the best experience possible. Highly Rated Tours: Our tours are curated and rated by real travelers, offering you the best experiences in Vietnam. Exclusive Local Souvenirs: Book a tour and receive a unique local gift handcrafted by regional artisans.",
+    "keyword": "Meetup - Travel",
+    "tag": "Meetup - Travel"
+  }
+}

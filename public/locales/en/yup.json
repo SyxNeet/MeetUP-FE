@@ -1,0 +1,15 @@
+{
+  "mixed": {
+    "default": "Please enter a {{field}}",
+    "required": "Please enter a {{field}}"
+  },
+  "string": {
+    "min": "{{field}} must be at least {{min}} characters",
+    "max": "{{field}} must be at most {{max}} characters",
+    "matches": "Please enter a {{field}}",
+    "email": "Please enter a valid email"
+  },
+  "custom" : {
+    "invalidPhone": "Invalid phone format"
+  }
+}

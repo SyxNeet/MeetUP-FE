@@ -1,0 +1,9 @@
+{
+    "tour": "Tour",
+    "filter": {
+        "duration": "Durations"
+    },
+    "button": {
+        "seeMore": "See more"
+    }
+}

@@ -1,0 +1,10 @@
+.scrollbar-custom {
+    scrollbar-width: none; /* For Firefox */
+}
+
+.custom-range-slider {
+    -webkit-appearance: none;
+    &::-webkit-slider-thumb {
+        opacity: 0;
+    }
+}

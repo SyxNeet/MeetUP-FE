@@ -1,0 +1,15 @@
+{
+  "mixed": {
+    "default": "Vui lòng nhập {{field}}",
+    "required": "Vui lòng nhập {{field}}"
+  },
+  "string": {
+    "min": "{{field}} phải có ít nhất {{min}} ký tự",
+    "max": "{{field}} phải ít hơn hoặc bằng {{max}} ký tự",
+    "matches": "Vui lòng nhập {{field}}",
+    "email": "Vui lòng nhập email hợp lệ"
+  },
+  "custom" : {
+    "invalidPhone": "Invalid phone format"
+  }
+}

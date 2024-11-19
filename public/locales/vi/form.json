@@ -1,0 +1,17 @@
+{
+    "email": {
+        "label": "email"
+    },
+    "address": {
+        "label": "address"
+    },
+    "whatsapp": {
+        "label": "whatsapp"
+    },
+    "name": {
+        "label": "name"
+    },
+    "messenger" : {
+        "label" : "messenger"
+    }
+}

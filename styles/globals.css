@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'Work Sans';
+    src: url('/fonts/WorkSans-VariableFont_wght.ttf') format('truetype');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+    --foreground-rgb: 0, 0, 0;
+    --background-start-rgb: 214, 219, 220;
+    --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --foreground-rgb: 255, 255, 255;
+        --background-start-rgb: 0, 0, 0;
+        --background-end-rgb: 0, 0, 0;
+    }
+}
+
+body {
+    color: rgb(var(--foreground-rgb));
+    padding: 0;
+    margin: 0;
+    font-family: 'Work Sans';
+    font-size: 16px;
+}
+
+html {
+    height: -webkit-fill-available;
+    scrollbar-gutter: stable;
+}
+
+.h-\[100vh\] {
+    min-height: -webkit-fill-available;
+}
+
+.min-h-\[100vh\] {
+    min-height: -webkit-fill-available;
+}
+
+.focus-effect {
+    @apply focus:border-primary-blue-500 focus:!text-primary-blue-500 focus:outline-none focus:ring-1 focus:ring-primary-blue-500;
+}
+.active-effect {
+    @apply border-primary-blue-500 !text-primary-blue-500 outline-none ring-1 ring-primary-blue-500;
+}
+
+.hide-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.hide-scroll {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+
+.min-h-available {
+    min-height: -webkit-fill-available;
+}
