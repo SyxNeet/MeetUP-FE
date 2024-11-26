@@ -14,7 +14,7 @@ import { CheckoutPageProvider, ICheckoutPageData } from '@/features/checkout/che
 import BackButton from '@/features/checkout/components/BackButton';
 import CheckoutForm from '@/features/checkout/components/CheckoutForm';
 import ConfirmInformation from '@/features/checkout/components/ConfirmInformation';
-import SpecialGift from '@/features/checkout/components/SpecialGift';
+// import SpecialGift from '@/features/checkout/components/SpecialGift';
 import TourInfo from '@/features/checkout/components/TourInfo';
 import { convertToUnavailableDatesData } from '@/features/checkout/helpers';
 import { convertToTourData } from '@/features/home/helper';

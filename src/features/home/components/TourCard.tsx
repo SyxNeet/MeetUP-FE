@@ -26,7 +26,7 @@ const TourCard: React.FC<CardProps> = (props) => {
         min_client,
         max_client,
         images,
-        gift,
+        // gift,
         numberOfDays,
         subtitle,
         slug,

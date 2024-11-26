@@ -21,7 +21,7 @@ import MoreInfoSection from '@/features/tour/detail/MoreInfoSection';
 import OverViewSection from '@/features/tour/detail/OverViewSection';
 import RelatedActivities from '@/features/tour/detail/RelatedActivities';
 import ReviewSection from '@/features/tour/detail/ReviewSection';
-import GiftSection from '@/features/tour/detail/rightSideBar/GiftSection';
+// import GiftSection from '@/features/tour/detail/rightSideBar/GiftSection';
 import PaymentSection from '@/features/tour/detail/rightSideBar/PaymentSection';
 import PickUpSection from '@/features/tour/detail/rightSideBar/PickUpSection';
 import ServiceSection from '@/features/tour/detail/rightSideBar/ServiceSection';
