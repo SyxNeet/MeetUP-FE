@@ -121,7 +121,8 @@ function TourDetail(props: ICheckoutPageProps) {
                         <div className="w-full flex-1">
                             <TourInfo />
                             <CheckoutForm />
-                            <SpecialGift />
+                            {/* TODO: Special gift comment */}
+                            {/* <SpecialGift /> */}
                         </div>
                         <div className="sticky top-[80px] h-full w-full max-w-[569px] max-xl:max-w-full max-xl:flex-col">
                             <ConfirmInformation />

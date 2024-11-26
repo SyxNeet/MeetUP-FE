@@ -142,7 +142,8 @@ const TourCard: React.FC<CardProps> = (props) => {
                                     );
                                 })}
                             </div>
-                            {gift.length > 0 ? (
+                            {/* TODO: Special gift comment */}
+                            {/* {gift.length > 0 ? (
                                 <div
                                     className={classNames(
                                         'rounded-[8px] bg-backgroundElevation-5 group-hover:bg-primary-blue-50',
@@ -166,7 +167,7 @@ const TourCard: React.FC<CardProps> = (props) => {
                                 </div>
                             ) : (
                                 <></>
-                            )}
+                            )} */}
                         </div>
                     </div>
                 </div>
