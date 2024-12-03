@@ -82,7 +82,7 @@ const GiftSlide: React.FC = () => {
                     })}
                 </div>
             </div>
-            <GiftModalDeskTop ref={modalRef} />
+            {/* <GiftModalDeskTop ref={modalRef} /> */}
             <div className="mt-3 flex flex-center">
                 <div className="relative h-[6px] w-[160px] rounded-[13px] bg-greyScale-5">
                     <div

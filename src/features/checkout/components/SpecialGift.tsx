@@ -100,7 +100,7 @@ function SpecialGift() {
                     );
                 })}
             </div>
-            <GiftModalDeskTop ref={modalRef} />
+            {/* <GiftModalDeskTop ref={modalRef} /> */}
         </Card>
     );
 }

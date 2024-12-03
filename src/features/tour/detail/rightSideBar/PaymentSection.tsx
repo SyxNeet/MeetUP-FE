@@ -92,7 +92,7 @@ function PaymentSection() {
                                 />
                             </div>
                         </Modal>
-                        <GiftModal />
+                        {/* <GiftModal /> */}
                     </div>
 
                     <div className="flex rounded-[6px] bg-primary-blue-500 px-2 py-1 flex-center-between">
