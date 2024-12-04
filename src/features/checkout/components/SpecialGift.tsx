@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 
 import { Assets } from '@/assets';
 import Card from '@/components/card/card';
-import GiftModalDeskTop, {
+import {
     IGiftModalDesktopRef,
 } from '@/features/tour/detail/rightSideBar/GiftModalDesktop';
 import {

@@ -4,7 +4,7 @@ import { classNames } from '@/common/helpers';
 
 import { useTourDetail } from '../../tourDetail.context';
 import { GiftItem } from './GiftItem';
-import GiftModalDeskTop, { IGiftModalDesktopRef } from './GiftModalDesktop';
+import { IGiftModalDesktopRef } from './GiftModalDesktop';
 import styles from './GiftSlide.module.scss';
 
 const GiftSlide: React.FC = () => {

@@ -10,7 +10,6 @@ import { useAppSelector } from '@/plugins/redux-toolkit/hooks';
 
 import { totalQuantitySelector } from '../../tour.reducer';
 import { useTourDetail } from '../../tourDetail.context';
-import GiftModal from './GiftModal';
 
 function PaymentSection() {
     const { tourDetail } = useTourDetail();
