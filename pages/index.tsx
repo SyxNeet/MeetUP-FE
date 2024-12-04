@@ -11,7 +11,6 @@ import { convertToImageData } from '@/common/helpers';
 import { IMeta } from '@/common/interfaces';
 import HeadMeta from '@/components/base/HeadMeta';
 import { MainLayout } from '@/components/layout/MainLayout';
-import HomeBanner from '@/features/home/components/Banner';
 import FilterSection from '@/features/home/components/FilterSection';
 import TourCardList from '@/features/home/components/TourCardList';
 import TourSlider from '@/features/home/components/TourSlider';
@@ -117,7 +116,6 @@ function HomePage(props: InferGetStaticPropsType<typeof getStaticProps>) {
                 </div>
                 <FilterSection />
                 <TourCardList />
-                <HomeBanner />
             </MainLayout>
         </HomePageProvider>
     );
