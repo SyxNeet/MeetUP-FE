@@ -10,7 +10,6 @@ import { IGift, IMeta } from '@/common/interfaces';
 import { storage, StorageKey } from '@/common/localStorage/localStore.service';
 import HeadMeta from '@/components/base/HeadMeta';
 import { MainLayout } from '@/components/layout/MainLayout';
-import HomeBanner from '@/features/home/components/Banner';
 import DownloadAppMobile from '@/features/home/components/DownloadAppMobile';
 import { convertToTourData } from '@/features/home/helper';
 import { ITourItem } from '@/features/home/interfaces';
@@ -154,9 +153,6 @@ function TourDetail(props: InferGetStaticPropsType<typeof getStaticProps>) {
                     </div>
                 </div>
                 <RelatedActivities />
-                <div className="hidden px-4 max-xl:block">
-                    <HomeBanner />
-                </div>
             </MainLayout>
         </TourDetailPageProvider>
     );

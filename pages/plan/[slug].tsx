@@ -3,7 +3,6 @@ import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import { SupportLanguage } from '@/common/constants';
 import { classNames } from '@/common/helpers';
 import { MainLayout } from '@/components/layout/MainLayout';
-import HomeBanner from '@/features/home/components/Banner';
 import DescriptionSection from '@/features/plan/components/detail.tsx/DescriptionSection';
 import HighlightSection from '@/features/plan/components/detail.tsx/HighlightSection';
 import RightSection from '@/features/plan/components/detail.tsx/RightSection';
@@ -61,7 +60,6 @@ function PlanDetailPage() {
                         <RightSection />
                     </div>
                 </div>
-                <HomeBanner />
             </div>
         </MainLayout>
     );
