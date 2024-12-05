@@ -144,11 +144,6 @@ function TourDetail(props: InferGetStaticPropsType<typeof getStaticProps>) {
                             <PaymentSection />
                             {/* TODO: Special gift comment */}
                             {/* <GiftSection /> */}
-                            {props.data?.tourDetail?.isDiscount ? (
-                                <div className="mt-3 max-xl:hidden">
-                                    <DownloadAppMobile />
-                                </div>
-                            ) : null}
                         </div>
                     </div>
                 </div>
