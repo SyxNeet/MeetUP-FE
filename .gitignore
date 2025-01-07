@@ -40,7 +40,6 @@ next-env.d.ts
 # use yarn only
 package-lock.json
 
-.env
 # sitemap
 public/sitemap.xml
 public/sitemap-0.xml
