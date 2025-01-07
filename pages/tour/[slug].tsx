@@ -10,7 +10,7 @@ import { IGift, IMeta } from '@/common/interfaces';
 import { storage, StorageKey } from '@/common/localStorage/localStore.service';
 import HeadMeta from '@/components/base/HeadMeta';
 import { MainLayout } from '@/components/layout/MainLayout';
-import DownloadAppMobile from '@/features/home/components/DownloadAppMobile';
+// import DownloadAppMobile from '@/features/home/components/DownloadAppMobile';
 import { convertToTourData } from '@/features/home/helper';
 import { ITourItem } from '@/features/home/interfaces';
 import { tourService } from '@/features/home/services/tour.service';
