@@ -117,7 +117,7 @@ export const ContactInfo = {
     ADDRESS: 'No. 134 Trung Kinh Street, Yen Hoa Ward, Cau Giay District, Hanoi',
     LOCATION:
         'https://www.google.com/maps/place/134+P.+Trung+Ki%CC%81nh,+Y%C3%AAn+Ho%C3%A0,+C%E1%BA%A7u+Gi%E1%BA%A5y,+H%C3%A0+N%E1%BB%99i,+Vietnam/@21.0199796,105.7897178,17z/data=!3m1!4b1!4m6!3m5!1s0x3135ab50c0f3eba9:0xac7b937c3c8c91de!8m2!3d21.0199746!4d105.7922927!16s%2Fg%2F11f3sg03nn?entry=ttu&g_ep=EgoyMDI0MDgyMS4wIKXMDSoASAFQAw%3D%3D',
-    HOTLINE: '+84 97 266 49 31 (Grace)',
+    HOTLINE: '+84 94 811 33 45 (Ms. Hynnee)',
     HOTLINE_2: '+84 90 624 49 14 (Sunny)',
     EMAIL: 'vn.meetup.travel@gmail.com',
     WEBSITE: 'business.meetup.vn',

@@ -119,14 +119,14 @@ const Footer: React.FC = () => {
                                             >
                                                 {ContactInfo.HOTLINE}
                                             </Link>
-                                            <br />
+                                            {/* <br />
                                             <Link
                                                 href={ContactInfo.WHATSAPP_LINK_2}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                             >
                                                 {ContactInfo.HOTLINE_2}
-                                            </Link>
+                                            </Link> */}
                                         </>
                                     }
                                     valueClassName="whitespace-nowrap"
